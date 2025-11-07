@@ -1,0 +1,111 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/output.css">
+</head>
+<body>
+    <div id="Home"></div>
+    <header class="flex flex-row justify-center">
+        <nav class="flex flex-row">
+            <div class="navbar-brand flex flex-col ">
+                <a href="index.html">
+                    <h2>Kopi Santai</h2>
+                    <h5>Nikmati Setiap Tegukan</h5>
+                </a>
+            </div>
+            <ul class="flex flex-row justify-end-safe">
+                <li><a href="#Home">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+            </ul>
+        </navca>
+    </header>
+    <div class="ReservationInfo">
+        <section id="ReservationInfoSection">
+        <h1>Reservasi Meja</h1>
+        <p>Untuk melakukan reservasi meja di Kopi Santai Caffee, silakan ikuti langkah-langkah berikut:</p>
+        <ul>
+            <li>Kunjungi halaman reservasi di situs web kami atau hubungi nomor telepon kami di +62 123 4567 890.</li>
+            <li>Pilih tanggal dan waktu yang Anda inginkan untuk reservasi.</li>
+            <li>Isi formulir reservasi dengan informasi yang diperlukan, termasuk nama, nomor telepon, dan jumlah tamu.</li>
+            <li>Kirimkan formulir dan tunggu konfirmasi dari tim kami melalui email atau telepon.</li>
+        </ul>
+    </div>
+
+    <div class="ReservationForm">
+        <section id="ReservationFormSection">
+        <h2>Formulir Reservasi</h2>
+        <form action="/submit_reservation" method="post">
+            <h3>Personal Information</h3>
+            <label for="name">Nama Lengkap:</label><br>
+            <input type="text" id="name" name="name" required class="nama"><br><br>
+            <label for="phone">Nomor Telepon:</label><br>
+            <input type="tel" id="phone" name="phone" required class="telpon"><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required class="email"><br><br>
+            <h3>Reservation Details</h3>
+            <label for="date">Tanggal Reservasi:</label><br>
+            <input type="date" id="date" name="date" required class="tanggal"><br><br>
+            <label for="time">Waktu Reservasi:</label><br>
+            <input type="time" id="time" name="time" required class="waktu"><br><br>
+            <label for="guests">Jumlah Tamu:</label><br>
+            <input type="number" id="guests" name="guests" min="1" required class="jumlahTamu"><br><br>
+            <label for="table type">Tipe Meja:</label><br>
+            <select id="table type" name="table type" required class="tipeMeja">
+                <option value="indoor">Indoor</option>
+                <option value="outdoor">Outdoor</option>
+            </select><br><br>
+            <h3>Additional Requests</h3>
+            <textarea id="requests" name="requests" rows="4" cols="50" placeholder="Masukkan permintaan tambahan di sini..." class="requestBox"></textarea><br><br>
+            <label for="terms & agreement">Saya setuju dengan syarat dan ketentuan yang berlaku.</label>
+            <input type="checkbox" id="terms & agreement" name="terms & agreement" required><br><br>
+            <input type="submit" value="Submit" class="submitButton">
+        </form>
+        <aside>
+            <h3>Catatan Penting</h3>
+            <ul>
+                <li>Reservasi harus dilakukan minimal 24 jam sebelum waktu yang diinginkan.</li>
+                <li>Harap datang tepat waktu untuk menghindari pembatalan otomatis.</li>
+                <li>Untuk perubahan atau pembatalan reservasi, silakan hubungi kami setidaknya 12 jam sebelumnya.</li>
+                <li>Reservasi juga dapat dilakukan dengan menghubungi nomor telepon atau whatsapp kami di +62 123 4567 890.</li>
+            </ul>
+        </aside>
+    </div>
+    <footer class="flex flex-row justify-center">
+        <div class="contacts">
+            <address>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Alamat: Jl. Raya No. 1, Jakarta, Indonesia</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>Telepon: +62 123-456-7890</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>Email: 0oE7y@example.com</p>
+                </div>
+            </address>
+        </div>
+        <div class="operating-hours">
+            <h3>Jam Operasional:</h3>
+            <p>Senin - Jumat: 09:00 - 22:00</p>
+            <p>Sabtu - Minggu: 10:00 - 23:00</p>
+        </div>
+        <div class="social-media">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2023 Kopi Santai. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
